@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+
+# Project-specific logs and data
+*.log
+
+# Operating System files
+.DS_Store
+Thumbs.db
